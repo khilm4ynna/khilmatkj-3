@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <img src="pro.png" alt="mie ayam"
+    style="widht:300%px; height:700px;"
+
+    <title></title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Warung Mie Ayam Mantap</h1>
+        <p>Lezat • Murah • Bikin Ketagihan</p>
+    </header>
+
+    <section class="menu">
+        <h2>Menu Mie Ayam</h2>
+
+        <div class="item">
+            <img src="mie ayam ori.jfif" alt="Mie Ayam Original">
+            <h3>Mie Ayam Original</h3>
+            <p>Rp 12.000</p>
+            <button onclick="pesanWA('Mie Ayam Original')">Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="mie ayam bakso.jpg" alt="Mie Ayam Bakso">
+            <h3>Mie Ayam Bakso</h3>
+            <p>Rp 15.000</p>
+            <button onclick="pesanWA('Mie Ayam Bakso')">Pesan Sekarang</button>
+        </div>
+
+        <div class="item">
+            <img src="mie ayam pangsit.webp" alt="Mie Ayam Pangsit">
+            <h3>Mie Ayam Pangsit</h3>
+            <p>Rp 14.000</p>
+            <button onclick="pesanWA('Mie Ayam Pangsit')">Pesan Sekarang</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>Khilma A'yunina      XI TKJ 3        </p>
+    </footer>
+
+<script>
+    function pesanWA(menu) {
+        let nomor = "6285861282382";  // Tanpa tanda +
+        let text = `Halo, saya ingin memesan ${menu}.`;
+        let url = `https://wa.me/${nomor}?text=${encodeURIComponent(text)}`;
+        window.open(url, "_blank");
+    }
+</script>
+
+</body>
+</html>
